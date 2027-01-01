@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#0B57D0</color>
+    <color name="teal">#176B63</color>
+    <color name="slate">#3B424C</color>
+    <color name="bg">#F3F5F8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_dark">#1F2937</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="border">#D8DEE6</color>
+</resources>
